@@ -1,0 +1,46 @@
+﻿CONVERSOR DE DOCUMENTOS - versão 1.0
+=====================================
+
+O que faz
+---------
+Converte arquivos da Área de Trabalho entre PDF, DOCX, TXT, CSV, HTML, PNG e JPEG.
+Sempre cria uma CÓPIA ("nome (convertido).formato"): o arquivo original nunca é alterado.
+Ao converter para PNG ou JPEG, abre um editor de imagem (riscar, marca-texto, cortar,
+redimensionar, girar, texto).
+
+Como usar
+---------
+1. Abra o ConversorDeDocumentos.exe. Um ícone aparece perto do relógio.
+2. Segure a tecla SHIFT, clique num arquivo da Área de Trabalho e mantenha o botão
+   apertado por meio segundo.
+3. Uma roleta aparece em volta do mouse. Empurre o mouse na direção do formato
+   desejado e solte o botão. Soltar no centro (ou sem mexer o mouse) cancela.
+4. Botão direito no ícone perto do relógio: iniciar com o Windows, reiniciar ou sair.
+
+Aviso do Windows e do antivírus
+-------------------------------
+- O programa não tem assinatura digital paga, então o Windows pode mostrar a tela azul
+  "O Windows protegeu o computador". Clique em "Mais informações" e depois em
+  "Executar assim mesmo".
+- Alguns antivírus podem desconfiar, porque o programa observa o mouse e a tecla Shift
+  (é assim que ele percebe o gesto). Ele NÃO grava o que você digita, NÃO envia nada pela
+  internet e NÃO altera os seus arquivos originais.
+
+Requisitos
+----------
+- Windows 10 ou 11.
+- Para converter DOCX em PDF ou imagem com a aparência original é preciso ter o
+  Microsoft Word instalado. Sem ele, o resultado sai só com o texto.
+
+Algo não funciona?
+------------------
+- Abra o Prompt de Comando na pasta do programa e rode:
+      ConversorDeDocumentos.exe --verificar
+  Uma caixa mostra o que está funcionando e o que não está. Envie esse texto a quem
+  lhe passou o programa.
+- O registro de erros fica em:  %LOCALAPPDATA%\ConversorDocumentos\conversor.log
+
+Desinstalar
+-----------
+Botão direito no ícone perto do relógio, desmarque "Iniciar com o Windows" e clique em
+"Sair". Depois, apague a pasta do programa.

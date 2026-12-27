@@ -1,0 +1,10 @@
+pynput
+pywinauto
+pypdf
+python-docx
+pdf2docx
+pymupdf
+reportlab
+docx2pdf
+pillow
+pystray
